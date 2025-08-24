@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <div id="start-screen" class="screen">
+    <h1>✨ Welcome to the Quiz ✨</h1>
+    <p>Test your knowledge with random questions!</p>
+    <button id="startBtn">Start Quiz</button>
+  </div>
+
+  <div id="quiz-screen" class="screen hidden">
+    <div id="timer">⏳ Time Left: 15s</div>
+    <div id="quiz"></div>
+    <div class="controls">
+      <button id="prevBtn">Previous</button>
+      <button id="nextBtn">Next</button>
+      <button id="submitBtn" class="hidden">Submit</button>
+    </div>
+  </div>
+
+  <div id="result" class="screen hidden"></div>
+
+  <script src="index.js"></script>
+</body>
+</html>
